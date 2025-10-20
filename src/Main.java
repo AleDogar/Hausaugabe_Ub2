@@ -18,6 +18,10 @@ public class Main {
         // 3. Maximale Summe von n-1 Zahlen
         int maxSum = arrayUtils.getMaxSumVonNMinus1(zahlen);
         System.out.println("Maximale Summe von n-1 Zahlen: " + maxSum);
+
+        // 4. Minimale Summe von n-1 Zahlen
+        int minSum = arrayUtils.getMinSumVonNMinus1(zahlen);
+        System.out.println("Minimale Summe von n-1 Zahlen: " + minSum);
     }
 
     public static void main(String[] args) {

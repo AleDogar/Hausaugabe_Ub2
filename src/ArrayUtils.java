@@ -40,4 +40,19 @@ public class ArrayUtils {
 
         return summe - min;
     }
+
+    // 4. Minimale Summe von n-1 Zahlen
+    public int getMinSumVonNMinus1(int[] zahlen) {
+        if (zahlen == null || zahlen.length == 0) return 0;
+
+        int summe = 0;
+        int max = zahlen[0];
+
+        for (int i = 0; i < zahlen.length; i++) {
+            summe += zahlen[i];
+            if (zahlen[i] > max) max = zahlen[i];
+        }
+
+        return summe - max;
+    }
 }
