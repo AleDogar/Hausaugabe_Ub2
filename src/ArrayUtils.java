@@ -1,0 +1,28 @@
+public class ArrayUtils {
+
+    // 1. Maximale Zahl
+    public int getMax(int[] zahlen) {
+        if (zahlen == null || zahlen.length == 0) return Integer.MIN_VALUE;
+
+        int max = zahlen[0];
+        for (int i = 1; i < zahlen.length; i++) {
+            if (zahlen[i] > max) {
+                max = zahlen[i];
+            }
+        }
+        return max;
+    }
+
+    // 2. Minimale Zahl
+    public int getMin(int[] zahlen) {
+        if (zahlen == null || zahlen.length == 0) return Integer.MAX_VALUE;
+
+        int min = zahlen[0];
+        for (int i = 1; i < zahlen.length; i++) {
+            if (zahlen[i] < min) {
+                min = zahlen[i];
+            }
+        }
+        return min;
+    }
+}
